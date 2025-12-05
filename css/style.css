@@ -1,0 +1,60 @@
+html body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: white;
+    scroll-behavior: smooth;
+}
+*{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.head{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-right: 2rem;
+  
+    
+    
+}
+
+    
+
+
+.navbar a{
+    justify-content: right;
+    text-decoration: none;
+    color: black;
+    padding: 32px 16px;
+
+}
+ .navbar a:hover {
+    color: aqua;
+    
+
+ }
+
+.logo {
+    border-radius: 50%;
+    background-size: cover;
+    
+}
+
+#home {
+    padding-left: 2rem;
+    
+}
+
+#ourprofile h2 {
+  font-weight: bold;  
+  margin-bottom: 20px;
+}
+
+
+
+#ourprofile {
+    padding-left: 2rem;
+    text-align: center;
+    padding-top: 25px;
+}

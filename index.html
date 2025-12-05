@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="css\style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+ 
+    <header class="head">
+        
+<div class="logo"><img src="asset/smkwikrama.png" alt="" width="64px" height="64px"></div>
+        <nav class="navbar">
+
+            <a href="#home">home</a>
+            <a href="#ourprofile">our profile</a>
+            <a href="#portofolio">portofolio</a>
+            <a href="#pesan">massage us</a>
+        </nav>
+
+    </header>
+    <hr>
+
+    <main></main>
+
+    <main>
+        <section id="home"  class="min-h-[800px]" style="padding: 2rem;">
+        <h2 class="text-xl font-bold" id="msg"></h2>
+        <p>Ini Adalah project Muhammad Almer Fa'iq Ramadhan</p>
+    </section>
+<hr>
+    <section id="ourprofile" class="min-h-[800px] text-center">
+        <h2 class="text-xl font-bold">Our Profile</h2>
+        <p style="max-width: 600px; margin: auto; line-height: 1.6; margin-bottom: 50px;">Nama Saya Adalah Muhammad Almer Fa'iq Ramadhan. Saya adalah murid dari SMK Wikrama Bogor.
+            Jurusan saya adalah jurusan PPLG dan saya baru bisa beberapa bahasa pemograman seperti HTML, CSS, dan juga JavaScript</p>
+        <h3 class="text-xl font-bold">Latar Belakang Pendidkan</h3>
+        <p>-SDN Lawang Gintung 1</p>
+        <p>-MTS Al-Amin Ciamis</p>
+        <p>-SMK Wikrama Bogor</p>
+    </section>
+<hr>
+
+<section id="portofolio" class="min-h-[600px] text-center">
+    <h2> ini adalah protofolio Saya yaitu membuat starup</h2>
+<div><img src="asset/starup.png" style="height: 250px; display: block; margin: 0 auto; width: 80%; height: auto;" class="w-4/5 h-auto rounded-lg shadow-lg"></div>
+</section>
+<hr>
+
+
+<section  id="pesan" class="min-h-[800px] max-w-lg mx-auto">
+    <h2>Massage Us</h2>
+ <h1>Send me a message!!</h1>
+            <form>
+                
+                <label class="block mb-2">Nama :</label>
+                <input class="w-full p-2 border rounded" type="text" id="username" placeholder="Enter your name" required><br><br>
+
+                <label class="block mb-2">Email :</label>    
+                <input class="w-full p-2 border rounded" type="email" id="email" placeholder="enter your email" required><br><br>
+
+            
+
+
+                <label class="block mb-2">Message : </label><br>
+                <textarea class="w-full p-2 border rounded" id="message" cols="30" rows="10" placeholder="Send your message" required></textarea><br><br>
+
+                <button class="px-4 py-2 bg-blue-500 text-white rounded" onclick="validasiData()">Submit</button>
+            </form>
+
+            <h2 id="output"></h2>
+
+
+
+</section>
+<hr>
+    </main>
+    
+    <footer></footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
